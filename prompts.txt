@@ -1,0 +1,110 @@
+Great 🚀 Let’s complete **Step 1 (Deepsite prompt writing)**.
+Since Deepsite is an **AI website builder** (vibe code aesthetic sites), you need to **give it a detailed prompt** describing:
+
+* The **purpose** of the site
+* The **features** you want (pages, login, chat, etc.)
+* The **design style** (aesthetic, modern, minimal, etc.)
+
+Here’s a ready-to-use prompt for your project **Get a Skill**:
+
+---
+
+### 📝 Prompt for Deepsite
+
+```
+Build a modern, aesthetic website called "Get a Skill".
+
+Purpose: A platform where users can share their skills, experiences, and connect with others. It should allow skill sharing, chatting, calling, and have an AI assistant bot for guidance.
+
+Pages and Layout:
+1. Home Page → Welcoming design, highlight "Share your skills, learn from others".
+2. About Us Page → Explain the mission of Get a Skill.
+3. Profile Page → Each user can showcase their skills, experience, and connect with others.
+4. Login & Signup Page → Clean design with username, email, password fields.
+5. Chat & Call Feature → Messaging interface + simple call button for connections.
+6. AI Assistant Page → A chatbot-style interface for answering questions and guiding users.
+
+Design:
+- Clean, modern, responsive layout
+- Vibrant gradient colors + minimalistic UI
+- Attractive navbar with links: Home | About Us | Profile | Chat | AI Bot | Login
+- Smooth animations and hover effects
+
+Extra:
+- Include a footer with social media links and copyright.
+- Use friendly fonts and icons for skills, chat, and AI bot.
+```
+
+---
+
+⚡ How to use it:
+
+1. Go to **[Deepsite](https://enzostvs-deepsite.hf.space/projects/new)**.
+2. Paste the prompt above into the project description box.
+3. Click **Generate**.
+4. Preview → If you like it, **Export/Download** the website code (ZIP).
+
+👉 That completes **Step 1** ✅ You’ll now have your **website files** (`index.html`, `style.css`, `script.js`) to move forward.
+
+---
+
+Do you want me to also **write a simple sample homepage code** for “Get a Skill” so you can compare with what Deepsite gives you?
+Perfect 👍 If you want Deepsite to generate a **multi-page website** (with Home, About, Profile, Login, Chat, and AI Bot pages) where the **navbar links actually work**, you need to be very clear in your prompt.
+
+Here’s a **ready-to-use prompt** you can paste into Deepsite 👇
+
+---
+
+### 📝 Prompt for Deepsite (Multi-Page Site)
+
+```
+Build a multi-page website called "Get a Skill".
+
+Purpose:
+A platform where users can share their skills, experiences, and connect with others. The site must allow users to login, view profiles, chat, call, and get AI assistant support.
+
+Pages Required:
+1. Home Page (index.html) → Welcoming hero section with "Share your skills, learn from others". 
+2. About Us Page (about.html) → Explain the mission of Get a Skill and how it works.
+3. Profile Page (profile.html) → A simple layout for displaying user details and their skills.
+4. Login Page (login.html) → A clean login form with username/email and password.
+5. Chat Page (chat.html) → A simple chat interface with message bubbles and a call button.
+6. AI Bot Page (ai-bot.html) → A chatbot-style page where an AI assistant answers questions.
+
+Navigation Bar:
+- A top navbar on every page with links:
+  Home → index.html
+  About → about.html
+  Profile → profile.html
+  Chat → chat.html
+  AI Bot → ai-bot.html
+  Login → login.html
+
+Design:
+- Modern, responsive, minimalistic design
+- Use a consistent header and footer across all pages
+- Smooth animations and hover effects
+- Attractive gradient background with professional fonts
+
+Extra:
+- Footer with social media links and copyright
+- Add icons for Profile, Chat, AI Bot, and Login
+- Ensure clicking navbar links opens the correct page
+```
+
+---
+
+👉 Steps for you:
+
+1. Open **[Deepsite](https://enzostvs-deepsite.hf.space/projects/new)**.
+2. Paste the prompt above.
+3. Click **Generate**.
+4. After preview → Click **Export/Download Project**.
+5. You should now get a **ZIP file** containing multiple HTML files (`index.html`, `about.html`, `login.html`, etc.) where links actually work.
+
+---
+
+Do you also want me to **write you a backup starter project** (with all pages connected manually in HTML) in case Deepsite still only generates one page?
+
+build attractive sign page
+remove sign up at top right because in login page there is sign up option

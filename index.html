@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get a Skill - Share Your Knowledge</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #6e8efb 0%, #a777e3 100%);
+        }
+        .skill-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex justify-between">
+                <div class="flex space-x-7">
+                    <div>
+                        <a href="index.html" class="flex items-center py-4 px-2">
+                            <span class="font-semibold text-gray-500 text-lg">Get a Skill</span>
+                        </a>
+                    </div>
+                    <div class="hidden md:flex items-center space-x-1">
+                        <a href="index.html" class="py-4 px-2 text-purple-500 border-b-4 border-purple-500 font-semibold">Home</a>
+                        <a href="about.html" class="py-4 px-2 text-gray-500 font-semibold hover:text-purple-500 transition duration-300">About</a>
+                        <a href="profile.html" class="py-4 px-2 text-gray-500 font-semibold hover:text-purple-500 transition duration-300">Profile</a>
+                        <a href="chat.html" class="py-4 px-2 text-gray-500 font-semibold hover:text-purple-500 transition duration-300">Chat</a>
+                        <a href="ai-bot.html" class="py-4 px-2 text-gray-500 font-semibold hover:text-purple-500 transition duration-300">AI Bot</a>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-3">
+                    <a href="login.html" class="py-2 px-2 font-medium text-gray-500 rounded hover:bg-purple-500 hover:text-white transition duration-300">Login</a>
+                    <a href="login.html" class="py-2 px-2 font-medium text-white bg-purple-500 rounded hover:bg-purple-400 transition duration-300">Sign Up</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button class="outline-none mobile-menu-button">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="hidden mobile-menu">
+            <ul class="">
+                <li><a href="index.html" class="block text-sm px-2 py-4 text-white bg-purple-500 font-semibold">Home</a></li>
+                <li><a href="about.html" class="block text-sm px-2 py-4 hover:bg-purple-500 transition duration-300">About</a></li>
+                <li><a href="profile.html" class="block text-sm px-2 py-4 hover:bg-purple-500 transition duration-300">Profile</a></li>
+                <li><a href="chat.html" class="block text-sm px-2 py-4 hover:bg-purple-500 transition duration-300">Chat</a></li>
+                <li><a href="ai-bot.html" class="block text-sm px-2 py-4 hover:bg-purple-500 transition duration-300">AI Bot</a></li>
+                <li><a href="login.html" class="block text-sm px-2 py-4 hover:bg-purple-500 transition duration-300">Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg text-white py-20">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6" data-aos="fade-down">Share Your Skills, Learn From Others</h1>
+            <p class="text-xl md:text-2xl mb-12" data-aos="fade-down" data-aos-delay="100">Connect with experts and enthusiasts to exchange knowledge and grow together.</p>
+            <div data-aos="fade-up" data-aos-delay="200">
+                <a href="login.html" class="bg-white text-purple-600 font-bold rounded-full py-4 px-8 shadow-lg uppercase tracking-wider hover:bg-gray-100 transition duration-300">Get Started</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-16" data-aos="fade-up">Why Choose Get a Skill?</h2>
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="w-full md:w-1/3 px-6 mb-10 md:mb-0" data-aos="fade-up" data-aos-delay="100">
+                    <div class="bg-white rounded-lg shadow-md p-8 skill-card transition duration-500">
+                        <div class="text-purple-500 mb-4">
+                            <i data-feather="users" class="w-10 h-10"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-4">Connect with Experts</h3>
+                        <p class="text-gray-600">Find and connect with professionals in your field of interest to learn from their experience.</p>
+                    </div>
+                </div>
+                <div class="w-full md:w-1/3 px-6 mb-10 md:mb-0" data-aos="fade-up" data-aos-delay="200">
+                    <div class="bg-white rounded-lg shadow-md p-8 skill-card transition duration-500">
+                        <div class="text-purple-500 mb-4">
+                            <i data-feather="message-square" class="w-10 h-10"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-4">Real-time Chat</h3>
+                        <p class="text-gray-600">Communicate instantly through our built-in chat system and schedule learning sessions.</p>
+                    </div>
+                </div>
+                <div class="w-full md:w-1/3 px-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="bg-white rounded-lg shadow-md p-8 skill-card transition duration-500">
+                        <div class="text-purple-500 mb-4">
+                            <i data-feather="cpu" class="w-10 h-10"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-4">AI Assistant</h3>
+                        <p class="text-gray-600">Get personalized recommendations and guidance from our AI-powered assistant.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Skills Section -->
+    <section class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-16" data-aos="fade-up">Popular Skills to Learn</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-lg shadow-md overflow-hidden" data-aos="fade-up" data-aos-delay="100">
+                    <img src="http://static.photos/technology/640x360/1" alt="Programming" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Programming</h3>
+                        <p class="text-gray-600 mb-4">Learn coding from experienced developers in various languages.</p>
+                        <a href="#" class="text-purple-500 font-semibold hover:text-purple-700">Explore →</a>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden" data-aos="fade-up" data-aos-delay="200">
+                    <img src="http://static.photos/education/640x360/2" alt="Design" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Graphic Design</h3>
+                        <p class="text-gray-600 mb-4">Master design tools and principles with creative professionals.</p>
+                        <a href="#" class="text-purple-500 font-semibold hover:text-purple-700">Explore →</a>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden" data-aos="fade-up" data-aos-delay="300">
+                    <img src="http://static.photos/finance/640x360/3" alt="Marketing" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Digital Marketing</h3>
+                        <p class="text-gray-600 mb-4">Learn strategies to grow businesses online from marketing experts.</p>
+                        <a href="#" class="text-purple-500 font-semibold hover:text-purple-700">Explore →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="gradient-bg text-white py-20">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6" data-aos="fade-down">Ready to Start Learning or Teaching?</h2>
+            <p class="text-xl mb-12" data-aos="fade-down" data-aos-delay="100">Join our community of knowledge sharers today.</p>
+            <div class="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-4" data-aos="fade-up" data-aos-delay="200">
+                <a href="login.html" class="bg-white text-purple-600 font-bold rounded-full py-4 px-8 shadow-lg uppercase tracking-wider hover:bg-gray-100 transition duration-300">Sign Up Free</a>
+                <a href="about.html" class="bg-transparent border-2 border-white text-white font-bold rounded-full py-4 px-8 uppercase tracking-wider hover:bg-white hover:text-purple-600 transition duration-300">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between">
+                <div class="mb-8 md:mb-0">
+                    <h3 class="text-xl font-bold mb-4">Get a Skill</h3>
+                    <p class="text-gray-400">Connecting knowledge seekers with knowledge sharers.</p>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-8">
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4">Explore</h4>
+                        <ul class="space-y-2">
+                            <li><a href="index.html" class="text-gray-400 hover:text-white transition duration-300">Home</a></li>
+                            <li><a href="about.html" class="text-gray-400 hover:text-white transition duration-300">About</a></li>
+                            <li><a href="profile.html" class="text-gray-400 hover:text-white transition duration-300">Profile</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4">Features</h4>
+                        <ul class="space-y-2">
+                            <li><a href="chat.html" class="text-gray-400 hover:text-white transition duration-300">Chat</a></li>
+                            <li><a href="ai-bot.html" class="text-gray-400 hover:text-white transition duration-300">AI Bot</a></li>
+                            <li><a href="login.html" class="text-gray-400 hover:text-white transition duration-300">Login</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4">Connect</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                                <i data-feather="facebook"></i>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                                <i data-feather="twitter"></i>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                                <i data-feather="instagram"></i>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                                <i data-feather="linkedin"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 Get a Skill. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const btn = document.querySelector("button.mobile-menu-button");
+        const menu = document.querySelector(".mobile-menu");
+
+        btn.addEventListener("click", () => {
+            menu.classList.toggle("hidden");
+        });
+
+        // Initialize AOS and Feather Icons
+        document.addEventListener('DOMContentLoaded', function() {
+            AOS.init({
+                duration: 800,
+                easing: 'ease-in-out',
+                once: true
+            });
+            feather.replace();
+        });
+    </script>
+</body>
+</html>

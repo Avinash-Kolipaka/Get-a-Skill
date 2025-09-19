@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat - Get a Skill</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #6e8efb 0%, #a777e3 100%);
+        }
+        .chat-container {
+            height: calc(100vh - 200px);
+        }
+        .messages {
+            height: calc(100% - 60px);
+        }
+        .message-input {
+            height: 60px;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex justify-between">
+                <div class="flex space-x-7">
+                    <div>
+                        <a href="index.html" class="flex items-center py-4 px-2">
+                            <span class="font-semibold text-gray-500 text-lg">Get a Skill</span>
+                        </a>
+                    </div>
+                    <div class="hidden md:flex items-center space-x-1">
+                        <a href="index.html" class="py-4 px-2 text-gray-500 font-semibold hover:text-purple-500 transition duration-300">Home</a>
+                        <a href="about.html" class="py-4 px-2 text-gray-500 font-semibold hover:text-purple-500 transition duration-300">About</a>
+                        <a href="profile.html" class="py-4 px-2 text-gray-500 font-semibold hover:text-purple-500 transition duration-300">Profile</a>
+                        <a href="chat.html" class="py-4 px-2 text-purple-500 border-b-4 border-purple-500 font-semibold">Chat</a>
+                        <a href="ai-bot.html" class="py-4 px-2 text-gray-500 font-semibold hover:text-purple-500 transition duration-300">AI Bot</a>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-3">
+                    <a href="login.html" class="py-2 px-2 font-medium text-gray-500 rounded hover:bg-purple-500 hover:text-white transition duration-300">Login</a>
+                    <a href="login.html" class="py-2 px-2 font-medium text-white bg-purple-500 rounded hover:bg-purple-400 transition duration-300">Sign Up</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button class="outline-none mobile-menu-button">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="hidden mobile-menu">
+            <ul class="">
+                <li><a href="index.html" class="block text-sm px-2 py-4 hover:bg-purple-500 transition duration-300">Home</a></li>
+                <li><a href="about.html" class="block text-sm px-2 py-4 hover:bg-purple-500 transition duration-300">About</a></li>
+                <li><a href="profile.html" class="block text-sm px-2 py-4 hover:bg-purple-500 transition duration-300">Profile</a></li>
+                <li><a href="chat.html" class="block text-sm px-2 py-4 text-white bg-purple-500 font-semibold">Chat</a></li>
+                <li><a href="ai-bot.html" class="block text-sm px-2 py-4 hover:bg-purple-500 transition duration-300">AI Bot</a></li>
+                <li><a href="login.html" class="block text-sm px-2 py-4 hover:bg-purple-500 transition duration-300">Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Chat Header -->
+    <section class="gradient-bg text-white py-8">
+        <div class="container mx-auto px-6">
+            <div class="flex items-center justify-between">
+                <h1 class="text-2xl md:text-3xl font-bold" data-aos="fade-down">Messages</h1>
+                <button class="bg-white text-purple-600 font-bold rounded-full py-2 px-4 shadow-md hover:bg-gray-100 transition duration-300 flex items-center" data-aos="fade-down" data-aos-delay="100">
+                    <i data-feather="plus" class="mr-2"></i> New Chat
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chat Content -->
+    <section class="py-8 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row">
+                <!-- Contacts List -->
+                <div class="w-full md:w-1/3 md:pr-4 mb-6 md:mb-0" data-aos="fade-right">
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                        <div class="p-4 border-b border-gray-200">
+                            <div class="relative">
+                                <input type="text" placeholder="Search contacts..." class="w-full pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500">
+                                <i data-feather="search" class="absolute left-3 top-3 text-gray-400"></i>
+                            </div>
+                        </div>
+                        <div class="overflow-y-auto" style="max-height: 500px;">
+                            <div class="p-4 border-b border-gray-200 hover:bg-gray-50 cursor-pointer flex items-center">
+                                <div class="w-12 h-12 rounded-full bg-purple-100 flex items-center justify-center mr-4">
+                                    <img src="http://static.photos/people/320x240/10" alt="Contact" class="w-full h-full object-cover rounded-full">
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold">Sarah Miller</h3>
+                                    <p class="text-gray-500 text-sm truncate">UX Design Expert • Last message: "Let's schedule our session..."</p>
+                                </div>
+                            </div>
+                            <div class="p-4 border-b border-gray-200 hover:bg-gray-50 cursor-pointer flex items-center">
+                                <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center mr-4">
+                                    <img src="http://static.photos/people/320x240/11" alt="Contact" class="w-full h-full object-cover rounded-full">
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold">Michael Chen</h3>
+                                    <p class="text-gray-500 text-sm truncate">Python Mentor • Last message: "I can help you with..."</p>
+                                </div>
+                            </div>
+                            <div class="p-4 border-b border-gray-200 hover:bg-gray-50 cursor-pointer flex items-center">
+                                <div class="w-12 h-12 rounded-full bg-green-100 flex items-center justify-center mr-4">
+                                    <img src="http://static.photos/people/320x240/12" alt="Contact" class="w-full h-full object-cover rounded-full">
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold">Emma Wilson</h3>
+                                    <p class="text-gray-500 text-sm truncate">Digital Marketing • Last message: "Here are the resources..."</p>
+                                </div>
+                            </div>
+                            <div class="p-4 border-b border-gray-200 hover:bg-gray-50 cursor-pointer flex items-center">
+                                <div class="w-12 h-12 rounded-full bg-yellow-100 flex items-center justify-center mr-4">
+                                    <img src="http://static.photos/people/320x240/13" alt="Contact" class="w-full h-full object-cover rounded-full">
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold">David Kim</h3>
+                                    <p class="text-gray-500 text-sm truncate">JavaScript Expert • Last message: "The callback function..."</p>
+                                </div>
+                            </div>
+                            <div class="p-4 hover:bg-gray-50 cursor-pointer flex items-center">
+                                <div class="w-12 h-12 rounded-full bg-red-100 flex items-center justify-center mr-4">
+                                    <img src="http://static.photos/people/320x240/14" alt="Contact" class="w-full h-full object-cover rounded-full">
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold">Lisa Johnson</h3>
+                                    <p class="text-gray-500 text-sm truncate">Graphic Design • Last message: "I'll send you the files..."</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chat Window -->
+                <div class="w-full md:w-2/3 md:pl-4" data-aos="fade-left" data-aos-delay="100">
+                    <div class="bg-white rounded-lg shadow-md chat-container flex flex-col">
+                        <!-- Chat Header -->
+                        <div class="p-4 border-b border-gray-200 flex items-center">
+                            <div class="w-10 h-10 rounded-full bg-purple-100 flex items-center justify-center mr-4">
+                                <img src="http://static.photos/people/320x240/10" alt="Contact" class="w-full h-full object-cover rounded-full">
+                            </div>
+                            <div>
+                                <h3 class="font-semibold">Sarah Miller</h3>
+                                <p class="text-gray-500 text-sm">UX Design Expert</p>
+                            </div>
+                            <div class="ml-auto flex space-x-2">
+                                <button class="p-2 rounded-full hover:bg-gray-100">
+                                    <i data-feather="phone"></i>
+                                </button>
+                                <button class="p-2 rounded-full hover:bg-gray-100">
+                                    <i data-feather="video"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Messages -->
+                        <div class="messages p-4 overflow-y-auto flex-1">
+                            <div class="space-y-4">
+                                <!-- Received Message -->
+                                <div class="flex items-start">
+                                    <div class="w-8 h-8 rounded-full bg-purple-100 flex items-center justify-center mr-3 mt-1">
+                                        <img src="http://static.photos/people/320x240/10" alt="Contact" class="w-full h-full object-cover rounded-full">
+                                    </div>
+                                    <div class="max-w-xs md:max-w-md bg-gray-100 rounded-lg p-3">
+                                        <p class="text-gray-800">Hi there! I saw your profile and noticed you're interested in UX design. I'd be happy to share some resources with you.</p>
+                                        <p class="text-gray-500 text-xs mt-1">10:30 AM</p>
+                                    </div>
+                                </div>
+
+                                <!-- Sent Message -->
+                                <div class="flex items-start justify-end">
+                                    <div class="max-w-xs md:max-w-md bg-purple-500 text-white rounded-lg p-3">
+                                        <p>That would be amazing! I'm just starting out and could really use some guidance.</p>
+                                        <p class="text-purple-200 text-xs mt-1">10:32 AM</p>
+                                    </div>
+                                    <div class="w-8 h-8 rounded-full bg-gray-100 flex items-center justify-center ml-3 mt-1">
+                                        <img src="http://static.photos/people/320x240/9" alt="You" class="w-full h-full object-cover rounded-full">
+                                    </div>
+                                </div>
+
+                                <!-- Received Message -->
+                                <div class="flex items-start">
+                                    <div class="w-8 h-8 rounded-full bg-purple-100 flex items-center justify-center mr-3 mt-1">
+                                        <img src="http://static.photos/people/320x240/10" alt="Contact" class="w-full h-full object-cover rounded-full">
+                                    </div>
+                                    <div class="max-w-xs md:max-w-md bg-gray-100 rounded-lg p-3">
+                                        <p class="text-gray-800">Great! I'll send you some beginner-friendly materials. We could also schedule a video call if you'd like to go through them together.</p>
+                                        <p class="text-gray-500 text-xs mt-1">10:33 AM</p>
+                                    </div>
+                                </div>
+
+                                <!-- Sent Message -->
+                                <div class="flex items-start justify-end">
+                                    <div class="max-w-xs md:max-w-md bg-purple-500 text-white rounded-lg p-3">
+                                        <p>That would be perfect. How about tomorrow afternoon?</p>
+                                        <p class="text-purple-200 text-xs mt-1">10:35 AM</p>
+                                    </div>
+                                    <div class="w-8 h-8 rounded-full bg-gray-100 flex items-center justify-center ml-3 mt-1">
+                                        <img src="http://static.photos/people/320x240/9" alt="You" class="w-full h-full object-cover rounded-full">
+                                    </div>
+                                </div>
+
+                                <!-- Received Message -->
+                                <div class="flex items-start">
+                                    <div class="w-8 h-8 rounded-full bg-purple-100 flex items-center justify-center mr-3 mt-1">
+                                        <img src="http://static.photos/people/320x240/10" alt="Contact" class="w-full h-full object-cover rounded-full">
+                                    </div>
+                                    <div class="max-w-xs md:max-w-md bg-gray-100 rounded-lg p-3">
+                                        <p class="text-gray-800">Tomorrow at 2 PM works for me. I'll send you a calendar invite. Looking forward to our session!</p>
+                                        <p class="text-gray-500 text-xs mt-1">10:36 AM</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Message Input -->
+                        <div class="message-input p-4 border-t border-gray-200">
+                            <div class="flex items-center">
+                                <button class="p-2 rounded-full hover:bg-gray-100 mr-2">
+                                    <i data-feather="paperclip"></i>
+                                </button>
+                                <input type="text" placeholder="Type your message..." class="flex-1 border border-gray-300 rounded-full py-2 px-4 focus:outline-none focus:ring-2 focus:ring-purple-500">
+                                <button class="ml-2 p-2 bg-purple-500 text-white rounded-full hover:bg-purple-600">
+                                    <i data-feather="send"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between">
+                <div class="mb-8 md:mb-0">
+                    <h3 class="text-xl font-bold mb-4">Get a Skill</h3>
+                    <p class="text-gray-400">Connecting knowledge seekers with knowledge sharers.</p>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-8">
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4">Explore</h4>
+                        <ul class="space-y-2">
+                            <li><a href="index.html" class="text-gray-400 hover:text-white transition duration-300">Home</a></li>
+                            <li><a href="about.html" class="text-gray-400 hover:text-white transition duration-300">About</a></li>
+                            <li><a href="profile.html" class="text-gray-400 hover:text-white transition duration-300">Profile</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4">Features</h4>
+                        <ul class="space-y-2">
+                            <li><a href="chat.html" class="text-gray-400 hover:text-white transition duration-300">Chat</a></li>
+                            <li><a href="ai-bot.html" class="text-gray-400 hover:text-white transition duration-300">AI Bot</a></li>
+                            <li><a href="login.html" class="text-gray-400 hover:text-white transition duration-300">Login</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4">Connect</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                                <i data-feather="facebook"></i>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                                <i data-feather="twitter"></i>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                                <i data-feather="instagram"></i>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                                <i data-feather="linkedin"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 Get a Skill. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const btn = document.querySelector("button.mobile-menu-button");
+        const menu = document.querySelector(".mobile-menu");
+
+        btn.addEventListener("click", () => {
+            menu.classList.toggle("hidden");
+        });
+
+        // Initialize AOS and Feather Icons
+        document.addEventListener('DOMContentLoaded', function() {
+            AOS.init({
+                duration: 800,
+                easing: 'ease-in-out',
+                once: true
+            });
+            feather.replace();
+        });
+    </script>
+</body>
+</html>
